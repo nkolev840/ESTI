@@ -1,0 +1,7 @@
+html, body {
+	font-face: arial; font-size: 1em;
+	background-color: #efe; color: #030;
+}
+
+a { text-decoration: none; color: #020; }
+a:hover { text-decoration: underline; }
