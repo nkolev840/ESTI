@@ -1,17 +1,21 @@
 <!DOCTYPE html>
 <html><head><title>EZ05</title>
+<!--link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous"-->
 <link href="esti.css" rel="stylesheet" type="text/css"/>
 <script src="esti.js"></script>
 </head>
 <body>
 
-<h1>ESTI</h1>
+<!--h1>ESTI</h1-->
 
 <form onsubmit="return etsi.vfy(this)">
-	<h2>Common</h2>
-	Registration date: <input class="date"/>
-	Arrival: <input class="date"/>
-	Departure: <input class="date"/>
+	<h2>Reservation</h2>
+	<div>Arrival:<br><input class="date" placeholder="dd.mm.yyyy"/></div>
+	<div>Departure:<br/><input class="date" placeholder="dd.mm.yyyy"/></div>
+	<div>Guests:<br/><input class="num" oninput="esti.guestCntChng(this)"/></div>
+
+	<div id="guests">
+	</div>
 </form>
 
 </body></html>

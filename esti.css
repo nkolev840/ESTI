@@ -1,7 +1,26 @@
 html, body {
+	width: 98%;
 	font-face: arial; font-size: 1em;
 	background-color: #efe; color: #030;
 }
 
+h3 { padding: 2em 0 0 0; }
+
 a { text-decoration: none; color: #020; }
 a:hover { text-decoration: underline; }
+input { border-radius: 5px; }
+input.date { width: 6em; }
+input.num { width: 2em; }
+input.hp { width: 100%; }
+.num { text-align: right; }
+
+.container {
+	display: grid;
+	grid-template-columns: auto 1fr;
+}
+.container > div {
+	border-radius: 5px;
+	padding: 10px;
+	background-color: #eee;
+	border: 2px solid gray;
+}
